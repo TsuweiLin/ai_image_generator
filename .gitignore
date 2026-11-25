@@ -8,3 +8,4 @@ QA測試
 Shopee_mass_upload_2026-10-02_basic_template.xlsx
 test_batch_flow.py
 test_shopee_api.py
+shopee-product-image-generator
